@@ -1,0 +1,12 @@
+.form-control:focus,
+.form-select:focus{
+    box-shadow: none;
+    border-bottom: 3px solid #ddd !important;
+}
+.container .image{
+    width: 150px;
+    height: 150px;
+}
+.container .icon i{
+    cursor: pointer;
+}

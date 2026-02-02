@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Project-1</title>
+</head>
+<body>
+    <div class="container py-5">
+        <div class="form-floating mb-4">
+            <input oninput="validInputFields(regexName,this)" type="text" class="form-control rounded-0 border-0 border-bottom" id="floatingInputText" placeholder="name@example.com">
+            <p class="text-danger d-none fw-semibold pt-2 text-capitalize">Product Name Must start with capital letter followed by at least one char</p>
+            <label for="floatingInputText">Product Name</label>
+        </div>
+        <div class="form-floating mb-4">
+            <input oninput="validInputFields(regexPrice,this)" type="text" class="form-control rounded-0 border-0 border-bottom" id="floatingInputPrice" placeholder="name@example.com">
+            <p class="text-danger d-none fw-semibold pt-2 text-capitalize">Product price Must be greater than zero</p>
+            <label for="floatingInputPrice">Product Price</label>
+        </div>
+        <div class="form-floating mb-4">
+            <select onchange="validInputFields(regexCategory,this)" class="form-select rounded-0 border-0 border-bottom" id="floatingSelect" aria-label="Floating label select example">
+                <option selected disabled hidden>Choose Product Category</option>
+                <option>Mobile Phone</option>
+                <option>Laptop</option>
+                <option>Camera</option>
+                <option>Printer</option>
+                <option>TV</option>
+            </select>
+            <p class="text-danger d-none fw-semibold pt-2 text-capitalize">please choose product Category</p>
+            <label for="floatingSelect">Product Category</label>
+        </div>
+        <div class="form-floating mb-4">
+            <textarea oninput="validInputFields(regexDec,this)" type="text" class="form-control rounded-0 border-0 border-bottom" id="floatingInputDec" placeholder="name@example.com"></textarea>
+            <p class="text-danger d-none fw-semibold pt-2 text-capitalize">Product description Must be at least 4 char</p>
+            <label for="floatingInputDec">Product Description</label>
+        </div>
+        <div class="form-floating mb-4">
+            <input oninput="validImage()" type="file" class="form-control rounded-0 border-0 border-bottom" id="floatingInputImage" placeholder="name@example.com">
+            <p class="text-danger d-none fw-semibold pt-2 text-capitalize">please choose product image</p>
+            <label for="floatingInputImage">Product Image</label>
+        </div>
+        <button class="btn btn-info text-light my-2 d-block add" onclick="setProduct()">Add Product</button>
+        <button class="btn btn-danger text-light my-2 d-none update" onclick="updateTheProduct()">Update Product</button>
+    </div>
+    <div class="container">
+        <input type="search" class="form-control border-2 mb-5" placeholder="Search By Product Name" oninput="filter_data(this.value)"/>
+        <div class="row row-cols-5" id="content">
+            
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
